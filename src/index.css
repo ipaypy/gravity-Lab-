@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { @apply bg-ink text-paper font-sans antialiased; }
+/* R-39: all interactive elements show cursor:pointer by default */
+a[href], button, [role="button"], summary, label[for] { cursor: pointer; }
+button:disabled, a[aria-disabled="true"] { cursor: not-allowed; }
+:focus-visible { outline: 2px solid #F5F5F5; outline-offset: 3px; }
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
