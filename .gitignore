@@ -1,0 +1,6 @@
+# Buat .gitignore berisi node_modules dan dist
+"node_modules/`ndist/`n.DS_Store" | Out-File -Encoding utf8 .gitignore
+git rm -r --cached node_modules dist
+git add .gitignore
+git commit -m "Ignore node_modules and dist"
+git push
