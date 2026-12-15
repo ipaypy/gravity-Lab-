@@ -280,6 +280,24 @@ export default function App() {
                       </dd>
                     </div>
                   ))}
+                  {g.bundles && (
+                    <div>
+                      <dt className="text-sm font-semibold uppercase tracking-[0.15em] text-ink/60 mb-4">
+                        Bundle packages
+                      </dt>
+                      <dd className="space-y-3">
+                        {g.bundles.map((b) => (
+                          <div key={b.label} className="flex items-center justify-between border border-ink/15 p-4">
+                            <div>
+                              <span className="font-bold text-ink">{b.label}</span>
+                              <span className="ml-2 text-xs font-semibold uppercase tracking-wider text-green">{b.saving}</span>
+                            </div>
+                            <span className="text-2xl font-black tracking-tight">{idr(b.price)}</span>
+                          </div>
+                        ))}
+                      </dd>
+                    </div>
+                  )}
                 </dl>
                 <div className="mt-10">
                   <Btn
@@ -294,6 +312,42 @@ export default function App() {
                 </div>
               </div>
             ))}
+          </div>
+        </Section>
+
+        {/* 07.5 — Location */}
+        <Section id="location">
+          <Reveal>
+            <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 border-b border-paper/15 pb-8">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.25em] text-green">Lokasi</p>
+                <H2 className="mt-3">Find us here.</H2>
+              </div>
+              <div className="text-sm text-paper/70 leading-relaxed max-w-xs">
+                <p className="font-semibold text-paper">NEOS Royal Club</p>
+                <p className="mt-1">Bogor, Indonesia</p>
+                <a
+                  href="https://maps.google.com/?q=NEOS+Royal+Club+Bogor"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-block mt-2 text-green font-semibold hover:underline underline-offset-4"
+                >
+                  Open in Google Maps
+                </a>
+              </div>
+            </div>
+          </Reveal>
+          <div className="mt-10 w-full overflow-hidden border border-paper/15" style={{ aspectRatio: '16/7' }}>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3963.068292257038!2d106.82268787380589!3d-6.638441564892681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69c900266b21c3%3A0x914669b08711ff76!2sNEOS%20Royal%20Club!5e0!3m2!1sen!2sid!4v1795873303697!5m2!1sen!2sid"
+              width="100%"
+              height="100%"
+              style={{ border: 0, display: 'block' }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="strict-origin-when-cross-origin"
+              title="Gravity Lab location — NEOS Royal Club, Bogor"
+            />
           </div>
         </Section>
 

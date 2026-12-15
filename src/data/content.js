@@ -7,7 +7,7 @@ import group5 from '../img/group class/IMG_4865.jpg'
 import group6 from '../img/group class/IMG_4866.jpg'
 
 export const site = {
-  whatsapp: '6289652395908', // TODO: replace with the real number (country code + digits, no "+")
+  whatsapp: '6285800721188', // TODO: replace with the real number (country code + digits, no "+")
   instagram: 'https://instagram.com/gravitylab.id', // TODO: replace with the real handle
   tagline: 'TRAIN THE BODY. MASTER THE WEIGHT.',
 }
@@ -21,6 +21,7 @@ export const nav = [
   ['Gallery', 'gallery'],
   ['Schedule', 'schedule'],
   ['Pricing', 'pricing'],
+  ['Location', 'location'],
   ['FAQ', 'faq'],
   ['Contact', 'contact'],
 ]
@@ -66,8 +67,8 @@ export const pricing = [
   {
     name: 'Group Class',
     items: [
-      ['Trial session', 89000],
-      ['Regular session', 110000],
+      ['Trial session', 100000],
+      ['Regular session', 150000],
     ],
     cta: 'Book a group class',
   },
@@ -75,6 +76,10 @@ export const pricing = [
     name: 'Private Coaching',
     items: [
       ['Per session', 250000],
+    ],
+    bundles: [
+      { label: '8 sessions', price: 1800000, saving: '10% off' },
+      { label: '12 sessions', price: 2400000, saving: '20% off' },
     ],
     cta: 'Book private coaching',
   },
