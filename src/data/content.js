@@ -1,9 +1,9 @@
 // Edit all site content here.
-import group1 from '../img/group class/IMG_4772.jpg'
-import group2 from '../img/group class/IMG_4773.jpg'
-import group3 from '../img/group class/IMG_4774.jpg'
+import group1 from '../img/group class/movement_progression.jpg'
+import group2 from '../img/group class/strenght_fundamental.jpg'
+import group3 from '../img/group class/guide_technique.jpg'
 import group4 from '../img/group class/IMG_4775.jpg'
-import group5 from '../img/group class/IMG_4865.jpg'
+import group5 from '../img/group class/body_control.jpg'
 import group6 from '../img/group class/IMG_4866.jpg'
 
 export const site = {
